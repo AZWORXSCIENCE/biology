@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.1.0",
+  "id": "biology.metabolism.biomolecules-energy",
+  "title": "Biomolecules and Metabolism",
+  "domain": "biology",
+  "level": "beginner",
+  "version": "0.1.0",
+  "language": "en",
+  "license": "NOASSERTION",
+  "prerequisites": [
+    "biology.cell.cell-structure",
+    "chemistry.fundamentals.chemical-bonding",
+    "physics.mechanics.energy-conservation"
+  ],
+  "learning_objectives": [
+    "Connect the chemical structures of carbohydrates, lipids, proteins, and nucleic acids to their cellular functions.",
+    "Explain enzyme catalysis via transition-state stabilization and activation-energy reduction without shifting reaction equilibrium.",
+    "Apply the first and second laws of thermodynamics, Gibbs free energy, and ATP energy coupling to catabolic and anabolic pathways.",
+    "Summarize cellular respiration and photosynthesis conceptually as complementary redox and chemiosmotic energy-transfer systems.",
+    "Evaluate the assumptions and limitations of standard-state bioenergetics, idealized Michaelis-Menten kinetics, and simplified metabolic schematics."
+  ],
+  "assumptions": [
+    "Cellular ATP hydrolysis free energy uses the biochemical standard state (pH 7.0, 298.15 K, nominal Delta G0' = -30.5 kJ/mol) and approximates activities by molar concentrations.",
+    "Michaelis-Menten kinetics assumes a single non-cooperative substrate, quasi-steady-state enzyme-substrate complex, negligible reverse reaction ([P] = 0), and no allosteric or competitive inhibition.",
+    "Conceptual respiration and photosynthesis pathways omit fixed integer ATP yields per glucose because proton leak and shuttle pathways vary physiologically."
+  ],
+  "equations": [
+    {
+      "latex": "\\Delta G = \\Delta G^{\\circ\\prime} + R T \\ln\\left(\\frac{[\\text{ADP}][\\text{P}_i]}{[\\text{ATP}]\\,c^\\circ}\\right)",
+      "symbols": [
+        {
+          "symbol": "Delta_G",
+          "meaning": "Actual Gibbs free-energy change (kJ/mol)",
+          "unit": "kJ/mol"
+        },
+        {
+          "symbol": "Delta_G0_prime",
+          "meaning": "Biochemical standard free-energy change (-30.5 kJ/mol)",
+          "unit": "kJ/mol"
+        },
+        {
+          "symbol": "R",
+          "meaning": "Molar gas constant (8.314462618e-3 kJ/(mol*K))",
+          "unit": "kJ/(mol*K)"
+        },
+        {
+          "symbol": "T",
+          "meaning": "Absolute temperature (K)",
+          "unit": "K"
+        },
+        {
+          "symbol": "c_deg",
+          "meaning": "Standard reference concentration (1.0 mol/L)",
+          "unit": "mol/L"
+        }
+      ]
+    },
+    {
+      "latex": "\\Delta G_{\\text{net}} = \\Delta G_{\\text{target}} + n \\Delta G_{\\text{driver}}",
+      "symbols": [
+        {
+          "symbol": "Delta_G_net",
+          "meaning": "Net coupled free-energy change (kJ/mol)",
+          "unit": "kJ/mol"
+        },
+        {
+          "symbol": "Delta_G_target",
+          "meaning": "Endergonic target free energy (kJ/mol)",
+          "unit": "kJ/mol"
+        },
+        {
+          "symbol": "Delta_G_driver",
+          "meaning": "Exergonic driver free energy per turnover (kJ/mol)",
+          "unit": "kJ/mol"
+        },
+        {
+          "symbol": "n",
+          "meaning": "Integer stoichiometry of driver turnovers",
+          "unit": "dimensionless (count or ratio)"
+        }
+      ]
+    },
+    {
+      "latex": "v = \\frac{V_{\\max}[S]}{K_m + [S]}",
+      "symbols": [
+        {
+          "symbol": "v",
+          "meaning": "Initial reaction velocity (mmol/(L*s))",
+          "unit": "mmol/(L*s)"
+        },
+        {
+          "symbol": "V_max",
+          "meaning": "Maximum saturated velocity (mmol/(L*s))",
+          "unit": "mmol/(L*s)"
+        },
+        {
+          "symbol": "K_m",
+          "meaning": "Michaelis constant (mmol/L)",
+          "unit": "mmol/L"
+        },
+        {
+          "symbol": "[S]",
+          "meaning": "Substrate concentration (mmol/L)",
+          "unit": "mmol/L"
+        }
+      ]
+    }
+  ],
+  "references": [
+    "openstax2018bio2e_ch3",
+    "openstax2018bio2e_ch6",
+    "openstax2018bio2e_ch7",
+    "rosing1972atp",
+    "johnson2011michaelis",
+    "mitchell1961chemiosmotic",
+    "emblebi2026protein",
+    "bipm2019si"
+  ],
+  "validation": {
+    "level": "L0",
+    "limitations": [
+      "Preliminary research draft; independent human scientific review and rights verification deferred. Engineering tests do not certify scientific correctness. Original metadata, including equation labels, is preserved in evidence/mission-07-original/."
+    ]
+  },
+  "evidence": [
+    "evidence.md",
+    "examples.py",
+    "test_cases.json"
+  ]
+}

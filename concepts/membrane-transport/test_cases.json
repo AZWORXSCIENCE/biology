@@ -1,0 +1,122 @@
+{
+  "concept_id": "biology.cell.membrane-transport",
+  "version": "0.1.0",
+  "module": "examples.py",
+  "tolerance_policy": {
+    "rtol": 1e-08,
+    "atol": 1e-12,
+    "justification": "Elementary algebraic and logarithmic expressions using exact 2019 SI constants R and F achieve near machine precision in binary64."
+  },
+  "cases": [
+    {
+      "id": "mt_normal_fick_influx",
+      "category": "normal",
+      "function": "fick_membrane_flux",
+      "inputs": {
+        "permeability_m_s": 1e-06,
+        "c_out_mol_m3": 10.0,
+        "c_in_mol_m3": 2.0
+      },
+      "expected": 8e-06,
+      "independent_calculation": "1e-6 * (10.0 - 2.0) = 8e-6 mol/(m^2*s)."
+    },
+    {
+      "id": "mt_boundary_fick_equilibrium",
+      "category": "boundary",
+      "function": "fick_membrane_flux",
+      "inputs": {
+        "permeability_m_s": 1e-06,
+        "c_out_mol_m3": 5.0,
+        "c_in_mol_m3": 5.0
+      },
+      "expected": 0.0,
+      "independent_calculation": "Equal concentrations yield zero net flux."
+    },
+    {
+      "id": "mt_normal_osmotic_pressure",
+      "category": "normal",
+      "function": "vant_hoff_osmotic_pressure_pa",
+      "inputs": {
+        "molarity_mol_l": 0.3,
+        "temperature_k": 310.15,
+        "vant_hoff_i": 1.0
+      },
+      "expected": 773619.1743060681,
+      "independent_calculation": "300 * 8.31446261815324 * 310.15 Pa."
+    },
+    {
+      "id": "mt_normal_uncharged_active",
+      "category": "normal",
+      "function": "electrochemical_transport_dg_kj_mol",
+      "inputs": {
+        "c_in_mol_l": 10.0,
+        "c_out_mol_l": 1.0,
+        "charge_z": 0,
+        "delta_psi_v": 0.0,
+        "temperature_k": 310.15
+      },
+      "expected": {
+        "delta_g_kj_mol": 5.937746594705049,
+        "thermodynamic_regime": "active_energy_required_inward"
+      },
+      "independent_calculation": "8.31446261815324 * 310.15 * ln(10) / 1000 = 5.937746594705 kJ/mol."
+    },
+    {
+      "id": "mt_normal_cation_electrochemical",
+      "category": "normal",
+      "function": "electrochemical_transport_dg_kj_mol",
+      "inputs": {
+        "c_in_mol_l": 10.0,
+        "c_out_mol_l": 1.0,
+        "charge_z": 1,
+        "delta_psi_v": -0.07,
+        "temperature_k": 310.15
+      },
+      "expected": {
+        "chemical_term_kj_mol": 5.937746594705049,
+        "electrical_term_kj_mol": -6.753973248631701,
+        "delta_g_kj_mol": -0.8162266539266518,
+        "thermodynamic_regime": "passive_spontaneous_inward"
+      },
+      "independent_calculation": "5.937746594705 + (-6.753973248632) = -0.816226653927 kJ/mol."
+    },
+    {
+      "id": "mt_invalid_negative_concentration",
+      "category": "invalid",
+      "function": "fick_membrane_flux",
+      "inputs": {
+        "permeability_m_s": 1e-06,
+        "c_out_mol_m3": -1.0,
+        "c_in_mol_m3": 2.0
+      },
+      "expected_exception": "ValueError",
+      "independent_calculation": "Negative concentration is physically impossible."
+    },
+    {
+      "id": "mt_invalid_zero_kelvin",
+      "category": "invalid",
+      "function": "vant_hoff_osmotic_pressure_pa",
+      "inputs": {
+        "molarity_mol_l": 0.1,
+        "temperature_k": 0.0,
+        "vant_hoff_i": 1.0
+      },
+      "expected_exception": "ValueError",
+      "independent_calculation": "Temperature must be > 0 K."
+    },
+    {
+      "id": "mt_invalid_zero_c_in",
+      "category": "invalid",
+      "function": "electrochemical_transport_dg_kj_mol",
+      "inputs": {
+        "c_in_mol_l": 0.0,
+        "c_out_mol_l": 1.0,
+        "charge_z": 1,
+        "delta_psi_v": -0.07,
+        "temperature_k": 310.15
+      },
+      "expected_exception": "ValueError",
+      "independent_calculation": "ln(0) is undefined."
+    }
+  ]
+}

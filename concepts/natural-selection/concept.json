@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.1.0",
+  "id": "biology.evolution.natural-selection",
+  "title": "Evolution and Natural Selection",
+  "domain": "biology",
+  "level": "beginner",
+  "version": "0.1.0",
+  "language": "en",
+  "license": "NOASSERTION",
+  "prerequisites": [
+    "biology.genetics.inheritance"
+  ],
+  "learning_objectives": [
+    "Explain universal common ancestry, heritable variation, natural selection, Darwinian fitness, and adaptation.",
+    "Distinguish five population-level evolutionary forces: natural selection, genetic drift, gene flow, mutation, and non-random mating.",
+    "Apply the Hardy-Weinberg equilibrium null model alongside idealized selection, migration, and Wright-Fisher drift equations.",
+    "Explain mechanisms of speciation, reproductive isolation, and converging lines of empirical evidence for evolution.",
+    "Refute documented misconceptions about evolution and evaluate simplifying assumptions of population-genetics models."
+  ],
+  "assumptions": [
+    "Hardy-Weinberg equilibrium assumes an infinite, randomly mating diploid population with discrete non-overlapping generations and zero selection, mutation, or migration.",
+    "Single-locus deterministic viability selection assumes constant genotype fitnesses (w_AA, w_Aa, w_aa), random mating prior to selection, and infinite population size.",
+    "Idealized Wright-Fisher genetic drift models a constant finite diploid population of size N with neutral alleles, binomial gamete sampling, and no overlapping generations."
+  ],
+  "equations": [
+    {
+      "latex": "p + q = 1, \\quad p^2 + 2pq + q^2 = 1",
+      "symbols": [
+        {
+          "symbol": "p",
+          "meaning": "Allele A frequency (0 <= p <= 1)",
+          "unit": "dimensionless (count or ratio)"
+        },
+        {
+          "symbol": "q",
+          "meaning": "Allele a frequency (1 - p)",
+          "unit": "dimensionless (count or ratio)"
+        }
+      ]
+    },
+    {
+      "latex": "p_{t+1} = \\frac{p_t^2 w_{AA} + p_t q_t w_{Aa}}{\\bar{w}}, \\quad \\bar{w} = p_t^2 w_{AA} + 2 p_t q_t w_{Aa} + q_t^2 w_{aa}",
+      "symbols": [
+        {
+          "symbol": "p_t",
+          "meaning": "Allele A frequency at generation t",
+          "unit": "dimensionless (count or ratio)"
+        },
+        {
+          "symbol": "w_bar",
+          "meaning": "Mean population fitness (> 0)",
+          "unit": "dimensionless (count or ratio)"
+        }
+      ]
+    },
+    {
+      "latex": "p' = (1 - m) p_{\\text{res}} + m p_{\\text{mig}}",
+      "symbols": [
+        {
+          "symbol": "m",
+          "meaning": "Migration fraction (0 <= m <= 1)",
+          "unit": "dimensionless (count or ratio)"
+        },
+        {
+          "symbol": "p_res",
+          "meaning": "Resident frequency",
+          "unit": "dimensionless (count or ratio)"
+        },
+        {
+          "symbol": "p_mig",
+          "meaning": "Migrant frequency",
+          "unit": "dimensionless (count or ratio)"
+        }
+      ]
+    },
+    {
+      "latex": "\\operatorname{Var}(p_{t+1} \\mid p_t) = \\frac{p_t(1 - p_t)}{2N}",
+      "symbols": [
+        {
+          "symbol": "N",
+          "meaning": "Constant diploid population size (>= 1)",
+          "unit": "dimensionless (count or ratio)"
+        },
+        {
+          "symbol": "p_t",
+          "meaning": "Allele frequency at generation t",
+          "unit": "dimensionless (count or ratio)"
+        }
+      ]
+    }
+  ],
+  "references": [
+    "openstax2018bio2e_ch18",
+    "openstax2018bio2e_ch19",
+    "theobald2010commonancestry",
+    "hardy1908mendelian",
+    "edwards2008hardyweinberg",
+    "dequeiroz2007species",
+    "grant2002finches",
+    "gregory2009naturalselection",
+    "ucmp2026evolution"
+  ],
+  "validation": {
+    "level": "L0",
+    "limitations": [
+      "Preliminary research draft; independent human scientific review and rights verification deferred. Engineering tests do not certify scientific correctness. Original metadata, including equation labels, is preserved in evidence/mission-07-original/."
+    ]
+  },
+  "evidence": [
+    "evidence.md",
+    "examples.py",
+    "test_cases.json"
+  ]
+}

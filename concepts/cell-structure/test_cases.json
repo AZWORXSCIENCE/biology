@@ -1,0 +1,108 @@
+{
+  "concept_id": "biology.cell.cell-structure",
+  "version": "0.1.0",
+  "module": "examples.py",
+  "tolerance_policy": {
+    "rtol": 1e-09,
+    "atol": 1e-12,
+    "justification": "Closed-form algebraic and cube-root operations in IEEE 754 binary64 arithmetic retain at least 12 significant digits; 1e-9 relative tolerance guards against cross-platform libm rounding while catching formula errors."
+  },
+  "cases": [
+    {
+      "id": "cs_normal_prokaryote_sphere",
+      "category": "normal",
+      "function": "spherical_cell_metrics",
+      "inputs": {
+        "radius_um": 0.5,
+        "diffusion_coeff_um2_s": 100.0
+      },
+      "expected": {
+        "surface_area_um2": 3.141592653589793,
+        "volume_um3": 0.5235987755982988,
+        "sa_to_vol_per_um": 6.0,
+        "diffusion_time_s": 0.0004166666666666667
+      },
+      "independent_calculation": "A = pi; V = pi/6; SA:V = 6.0; tau = 1/2400 s."
+    },
+    {
+      "id": "cs_normal_eukaryote_sphere",
+      "category": "normal",
+      "function": "spherical_cell_metrics",
+      "inputs": {
+        "radius_um": 10.0,
+        "diffusion_coeff_um2_s": 100.0
+      },
+      "expected": {
+        "surface_area_um2": 1256.6370614359173,
+        "volume_um3": 4188.790204786391,
+        "sa_to_vol_per_um": 0.3,
+        "diffusion_time_s": 0.16666666666666666
+      },
+      "independent_calculation": "A = 400*pi; V = 4000*pi/3; SA:V = 0.3; tau = 1/6 s."
+    },
+    {
+      "id": "cs_boundary_millimeter_sphere",
+      "category": "boundary",
+      "function": "spherical_cell_metrics",
+      "inputs": {
+        "radius_um": 1000.0,
+        "diffusion_coeff_um2_s": 100.0
+      },
+      "expected": {
+        "sa_to_vol_per_um": 0.003,
+        "diffusion_time_s": 1666.6666666666667
+      },
+      "independent_calculation": "SA:V = 3/1000; tau = 5000/3 s."
+    },
+    {
+      "id": "cs_normal_cylindrical_elongation",
+      "category": "normal",
+      "function": "cylindrical_cell_comparison",
+      "inputs": {
+        "radius_um": 1.0,
+        "length_um": 100.0
+      },
+      "expected": {
+        "volume_um3": 314.1592653589793,
+        "sa_to_vol_per_um": 2.02,
+        "equiv_sphere_radius_um": 4.217163326508746,
+        "equiv_sphere_sa_to_vol_per_um": 0.7113786608980126,
+        "sa_to_vol_gain_factor": 2.839556639840499
+      },
+      "independent_calculation": "V = 100*pi; SA:V_cyl = 2.02; r_eq = 75^(1/3); gain = 2.02 * 75^(1/3) / 3."
+    },
+    {
+      "id": "cs_invalid_zero_radius",
+      "category": "invalid",
+      "function": "spherical_cell_metrics",
+      "inputs": {
+        "radius_um": 0.0,
+        "diffusion_coeff_um2_s": 100.0
+      },
+      "expected_exception": "ValueError",
+      "independent_calculation": "Zero radius causes division by zero."
+    },
+    {
+      "id": "cs_invalid_negative_diffusivity",
+      "category": "invalid",
+      "function": "spherical_cell_metrics",
+      "inputs": {
+        "radius_um": 5.0,
+        "diffusion_coeff_um2_s": -10.0
+      },
+      "expected_exception": "ValueError",
+      "independent_calculation": "Diffusivity must be strictly positive."
+    },
+    {
+      "id": "cs_invalid_nan_length",
+      "category": "invalid",
+      "function": "cylindrical_cell_comparison",
+      "inputs": {
+        "radius_um": 1.0,
+        "length_um": "NaN"
+      },
+      "expected_exception": "ValueError",
+      "independent_calculation": "Non-finite NaN length must be rejected."
+    }
+  ]
+}

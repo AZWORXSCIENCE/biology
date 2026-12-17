@@ -1,0 +1,400 @@
+{
+  "project": "AZWORXSCIENCE",
+  "mission": "Mission 07 — Biology Deep Research",
+  "bundle_root": "AZWORXSCIENCE-Biology-Mission07",
+  "version": "0.1.0",
+  "validation_level": "L0",
+  "license": "NOASSERTION",
+  "date_generated": "2026-12-17",
+  "counts": {
+    "concept_packages_completed": 6,
+    "concept_packages_target": 6,
+    "concept_files_delivered": 48,
+    "shared_files_delivered": 5,
+    "total_files_delivered": 53,
+    "total_files_target": 53,
+    "missing_or_incomplete_files": []
+  },
+  "shared_files": [
+    {
+      "path": "AZWORXSCIENCE-Biology-Mission07/RESEARCH_SUMMARY.md",
+      "size_bytes": 4845,
+      "sha256": "24f2b37838de0393add6390971a7c7f17779a0a4ad7737e1e3197e721e56f1a3"
+    },
+    {
+      "path": "AZWORXSCIENCE-Biology-Mission07/MANIFEST.json",
+      "role": "bundle_manifest"
+    },
+    {
+      "path": "AZWORXSCIENCE-Biology-Mission07/CONCEPT_DEPENDENCIES.json",
+      "size_bytes": 3759,
+      "sha256": "63ccffa1aaab49e9141be6f55bd4f51b036cedacf84990e5cc02ba6734b8bceb"
+    },
+    {
+      "path": "AZWORXSCIENCE-Biology-Mission07/SOURCE_REGISTRY.json",
+      "size_bytes": 26075,
+      "sha256": "192cf9a6545ffde6ca970dbd3c41a10a8f90b55e179af47ca1fa16560bc5a345"
+    },
+    {
+      "path": "AZWORXSCIENCE-Biology-Mission07/REFERENCES.bib",
+      "size_bytes": 17376,
+      "sha256": "8c1c46a19041471d288d7a1200d8e93420614f637ef7a973da41f26320f0af8b"
+    }
+  ],
+  "concept_packages": [
+    {
+      "concept_id": "biology.cell.cell-structure",
+      "title": "Cell Structure and Organization",
+      "directory": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/cell-structure",
+      "validation_level": "L0",
+      "license": "NOASSERTION",
+      "files": [
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/cell-structure/concept.json",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/cell-structure/theory.md",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/cell-structure/learn.id.md",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/cell-structure/derivation.md",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/cell-structure/examples.py",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/cell-structure/test_cases.json",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/cell-structure/references.bib",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/cell-structure/evidence.md"
+      ],
+      "file_metadata": [
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/cell-structure/concept.json",
+          "size_bytes": 3122,
+          "sha256": "726540323fa6e47fb42e3eb6f60fc4ef6c61f8aaea1575d154eab7c903aee921"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/cell-structure/theory.md",
+          "size_bytes": 9376,
+          "sha256": "476cc9b4ece25dae2aafd7de4c0953257d3a7bc1a2ad76fd4d20a97168117c46"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/cell-structure/learn.id.md",
+          "size_bytes": 5377,
+          "sha256": "6a47bbaef109080219a4d64223cfe5b5b67b714ab261c23db1cdd44e41b9e4a1"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/cell-structure/derivation.md",
+          "size_bytes": 2093,
+          "sha256": "55f4be5498d6f54ae2ea3fc9abec448b45f8f455f2fca6a6c751e14223c22dfb"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/cell-structure/examples.py",
+          "size_bytes": 2513,
+          "sha256": "9b45e6b36158802998ae84a164c23ba03a5a535c200e0cd8a7e03e2201d7ff3a"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/cell-structure/test_cases.json",
+          "size_bytes": 3427,
+          "sha256": "93cf3cc705f4a203cfb61deeb5b766425fd213ab8bf954fcb3f11b49f5e1202a"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/cell-structure/references.bib",
+          "size_bytes": 2423,
+          "sha256": "88b8093c34490652cd0d14faaeaaef659aec25676815c2e16e4573a8f9bf4245"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/cell-structure/evidence.md",
+          "size_bytes": 2676,
+          "sha256": "c6dc2637030cabcafad8ed58f45c98fdce3d49174aa23809698e071cbc96efc7"
+        }
+      ]
+    },
+    {
+      "concept_id": "biology.cell.membrane-transport",
+      "title": "Cell Membranes and Transport",
+      "directory": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/membrane-transport",
+      "validation_level": "L0",
+      "license": "NOASSERTION",
+      "files": [
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/membrane-transport/concept.json",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/membrane-transport/theory.md",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/membrane-transport/learn.id.md",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/membrane-transport/derivation.md",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/membrane-transport/examples.py",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/membrane-transport/test_cases.json",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/membrane-transport/references.bib",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/membrane-transport/evidence.md"
+      ],
+      "file_metadata": [
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/membrane-transport/concept.json",
+          "size_bytes": 3323,
+          "sha256": "772dc4bb0eba801c693ca3d9b6e1c3054d7aeefa22f2f906d3356aca777b0002"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/membrane-transport/theory.md",
+          "size_bytes": 7247,
+          "sha256": "1afb9de9147a0aa8171e97bd4002271b28d0594f7faccb3497f18878bb110bb4"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/membrane-transport/learn.id.md",
+          "size_bytes": 2723,
+          "sha256": "c202cd67e108d704e934ab7b7236310bdb3f554a870de47cd1fe929824c333b7"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/membrane-transport/derivation.md",
+          "size_bytes": 1473,
+          "sha256": "b959c51268554d03abbe674f916d31c1439039219cb5c944d80b43c861418948"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/membrane-transport/examples.py",
+          "size_bytes": 3242,
+          "sha256": "4a2bab85d2fefcd1651491ae91600261a59085392fda070b9455a5b9629fcccc"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/membrane-transport/test_cases.json",
+          "size_bytes": 3706,
+          "sha256": "ffae0a389c60bca739553d202aa8de997010f1d35c9fe6c0c0358aa2f4ee6dd8"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/membrane-transport/references.bib",
+          "size_bytes": 1908,
+          "sha256": "afb063338798a0a3ea572183ebbba50a45cfc45a6528b5f1df65903176f7f143"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/membrane-transport/evidence.md",
+          "size_bytes": 2386,
+          "sha256": "782a3d02dc300d88f934d28fec977b97689ae33e9054ec7a0e4182a116c1ec96"
+        }
+      ]
+    },
+    {
+      "concept_id": "biology.metabolism.biomolecules-energy",
+      "title": "Biomolecules and Metabolism",
+      "directory": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/biomolecules-energy",
+      "validation_level": "L0",
+      "license": "NOASSERTION",
+      "files": [
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/biomolecules-energy/concept.json",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/biomolecules-energy/theory.md",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/biomolecules-energy/learn.id.md",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/biomolecules-energy/derivation.md",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/biomolecules-energy/examples.py",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/biomolecules-energy/test_cases.json",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/biomolecules-energy/references.bib",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/biomolecules-energy/evidence.md"
+      ],
+      "file_metadata": [
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/biomolecules-energy/concept.json",
+          "size_bytes": 3675,
+          "sha256": "eba389ff0f622b31a2c5317ea4e94f7bc027cc806597eb5d068f7601c6c29bc9"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/biomolecules-energy/theory.md",
+          "size_bytes": 6288,
+          "sha256": "e9187235ea92bcc7ccd12afe7aba4c1bdcd55e403e45ea6aec4e4d63692efcae"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/biomolecules-energy/learn.id.md",
+          "size_bytes": 2635,
+          "sha256": "94703c21f6b4f15e2c800dfc3cee066d00830cc81ff668c1cae3d088b5143f94"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/biomolecules-energy/derivation.md",
+          "size_bytes": 1579,
+          "sha256": "ff44d95325ac8c1e23747b5533fccac782fc54b7a3f1fff8f90c3337f4c3b6e0"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/biomolecules-energy/examples.py",
+          "size_bytes": 2799,
+          "sha256": "54a35fa7c67bc70e933df087cdda845c4d0025b647886c4e21c7655d98ee0803"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/biomolecules-energy/test_cases.json",
+          "size_bytes": 3731,
+          "sha256": "c60d4e06c4ee9995a99179701c6d39a233c846f1eba9e32194fd9992dfff367f"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/biomolecules-energy/references.bib",
+          "size_bytes": 3065,
+          "sha256": "ced8d764b06ccf346d905c01e6fd3e204b7f00ed3c7992bd69a4a6f953c65408"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/biomolecules-energy/evidence.md",
+          "size_bytes": 2590,
+          "sha256": "fba277aabf20824d9e396104e6cca7ffaac663005f46544fcb73260a9a57cd84"
+        }
+      ]
+    },
+    {
+      "concept_id": "biology.genetics.dna-gene-expression",
+      "title": "DNA and Gene Expression",
+      "directory": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/dna-gene-expression",
+      "validation_level": "L0",
+      "license": "NOASSERTION",
+      "files": [
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/dna-gene-expression/concept.json",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/dna-gene-expression/theory.md",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/dna-gene-expression/learn.id.md",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/dna-gene-expression/derivation.md",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/dna-gene-expression/examples.py",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/dna-gene-expression/test_cases.json",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/dna-gene-expression/references.bib",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/dna-gene-expression/evidence.md"
+      ],
+      "file_metadata": [
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/dna-gene-expression/concept.json",
+          "size_bytes": 2928,
+          "sha256": "bd45c87598e968da773425857dc12f6df43575c41873a3fe7a1e9f68756b4b93"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/dna-gene-expression/theory.md",
+          "size_bytes": 5345,
+          "sha256": "7c0b88a9dee9b1aacf947aa1cdadd74fcaf8cbaa22c2b5cfcec403097d12120b"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/dna-gene-expression/learn.id.md",
+          "size_bytes": 2459,
+          "sha256": "5b5a4ec8ddb296cab4d441114ced91d2d4f0aeb1dc2c4b230a4c91ca4a76f3e6"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/dna-gene-expression/derivation.md",
+          "size_bytes": 1279,
+          "sha256": "3ccd14f99b078c8be4fdbd49a0fa7cdec74c5f9b2d9de77f40c79556aaf57244"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/dna-gene-expression/examples.py",
+          "size_bytes": 4325,
+          "sha256": "3eb64fb23d8b21f3dccee422ff77408ad841d5c8b05a790ce5125ee07050dbac"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/dna-gene-expression/test_cases.json",
+          "size_bytes": 3194,
+          "sha256": "17c5599495a26427e1e4396e74c6f8ae23afa4bd47b61fd826824682662c5c0f"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/dna-gene-expression/references.bib",
+          "size_bytes": 4252,
+          "sha256": "f1e4792fd4685e96442eddf38beca304256405b60d32e61e7ac592df3a0ea2d0"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/dna-gene-expression/evidence.md",
+          "size_bytes": 2139,
+          "sha256": "43789f57a391b9bd603c4800dbd6ce7da4a84b559753f2d118b62e76c53e7296"
+        }
+      ]
+    },
+    {
+      "concept_id": "biology.genetics.inheritance",
+      "title": "Inheritance and Genetic Variation",
+      "directory": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/inheritance",
+      "validation_level": "L0",
+      "license": "NOASSERTION",
+      "files": [
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/inheritance/concept.json",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/inheritance/theory.md",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/inheritance/learn.id.md",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/inheritance/derivation.md",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/inheritance/examples.py",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/inheritance/test_cases.json",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/inheritance/references.bib",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/inheritance/evidence.md"
+      ],
+      "file_metadata": [
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/inheritance/concept.json",
+          "size_bytes": 2850,
+          "sha256": "faf971de8e09ffbecb25f47d1a1e268ebe6802621fe5dcad7d484df04852f7b5"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/inheritance/theory.md",
+          "size_bytes": 3562,
+          "sha256": "6c1c6e3995a83d21b7b7cf28bd88c2bfb6dea54e8f3b8d80f49cfd8cef86152d"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/inheritance/learn.id.md",
+          "size_bytes": 1817,
+          "sha256": "8f8aa463f1f631c5674dfb704418722f8ae2fc82ab5b3edf32a11dc83b7821d8"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/inheritance/derivation.md",
+          "size_bytes": 1079,
+          "sha256": "05d3824acec001586edc6fdc7aafd71a091e347a97ffeba2dba86789393af6fd"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/inheritance/examples.py",
+          "size_bytes": 4187,
+          "sha256": "445d03807e7de5f96e6f0b44a9714d038dffb5c0f352ad8675f09f0908f21bae"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/inheritance/test_cases.json",
+          "size_bytes": 3960,
+          "sha256": "a98c9b9b2acfa707ea1b2a92ca0dc7d3e6a20843d47739f5543b3de01d2cc2a6"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/inheritance/references.bib",
+          "size_bytes": 2727,
+          "sha256": "63bf86450d7a19be48d8b532ee2f7a724a4ea10181cd5c04a5423fe6448a550c"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/inheritance/evidence.md",
+          "size_bytes": 1405,
+          "sha256": "b1d12f00407727417a2eba85fe5455f7c16ce6cd9b39f8bdb655fc846f5bdfc0"
+        }
+      ]
+    },
+    {
+      "concept_id": "biology.evolution.natural-selection",
+      "title": "Evolution and Natural Selection",
+      "directory": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/natural-selection",
+      "validation_level": "L0",
+      "license": "NOASSERTION",
+      "files": [
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/natural-selection/concept.json",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/natural-selection/theory.md",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/natural-selection/learn.id.md",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/natural-selection/derivation.md",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/natural-selection/examples.py",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/natural-selection/test_cases.json",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/natural-selection/references.bib",
+        "AZWORXSCIENCE-Biology-Mission07/biology/concepts/natural-selection/evidence.md"
+      ],
+      "file_metadata": [
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/natural-selection/concept.json",
+          "size_bytes": 3366,
+          "sha256": "bd0fec98b6f94b5dd3ecd635f4d70efd8d59e23077d4c94ff5cbde27cad71ba7"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/natural-selection/theory.md",
+          "size_bytes": 3402,
+          "sha256": "d689e06faa1605367beb0f120de9927f2e83323315b1a89f00ef3a14a965c450"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/natural-selection/learn.id.md",
+          "size_bytes": 1874,
+          "sha256": "8f9c4ea2cc008d43a16e2441b896d4998b501078a9e0edcac8a59c6639e37c58"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/natural-selection/derivation.md",
+          "size_bytes": 1188,
+          "sha256": "29d3ab9396b7ae3c0ac21db4fddddca54c1af9830258fa08b57df8c7eb331a00"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/natural-selection/examples.py",
+          "size_bytes": 4429,
+          "sha256": "e76802bc34b5bfc314d226d0bfcecb02357b7ab52a834eca8e4a368b4b600c22"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/natural-selection/test_cases.json",
+          "size_bytes": 3506,
+          "sha256": "2b74e209e28b97069c249b6470ee66d5891a9ff8f7ccb82c63b929d4bf9f4f99"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/natural-selection/references.bib",
+          "size_bytes": 3565,
+          "sha256": "56ff797d6f7fc09ef13cbb2688566da4e8be1a72e10e24959e86b9cc7ebc8346"
+        },
+        {
+          "path": "AZWORXSCIENCE-Biology-Mission07/biology/concepts/natural-selection/evidence.md",
+          "size_bytes": 1619,
+          "sha256": "849c7489313e43a35e5c55215c3cdfa31482cce8dee2b46e8e49f1ba1a8f7409"
+        }
+      ]
+    }
+  ]
+}

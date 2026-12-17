@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.1.0",
+  "id": "biology.cell.membrane-transport",
+  "title": "Cell Membranes and Transport",
+  "domain": "biology",
+  "level": "beginner",
+  "version": "0.1.0",
+  "language": "en",
+  "license": "NOASSERTION",
+  "prerequisites": [
+    "biology.cell.cell-structure",
+    "chemistry.quantitative.solution-concentration"
+  ],
+  "learning_objectives": [
+    "Describe the amphipathic phospholipid bilayer and the updated fluid mosaic model of membrane organization.",
+    "Distinguish integral, peripheral, channel, carrier, and pump membrane proteins and explain selective permeability.",
+    "Contrast simple diffusion, facilitated diffusion, osmosis, primary active transport, secondary active transport, endocytosis, and exocytosis.",
+    "Explain concentration and electrochemical gradients and quantify idealized transmembrane flux, osmotic pressure, and transport free energy.",
+    "Evaluate the simplifying assumptions and biophysical limitations of idealized linear diffusion and dilute-solution osmotic equations."
+  ],
+  "assumptions": [
+    "Fick's first law across a membrane assumes a homogeneous, planar lipid barrier of constant permeability coefficient P and steady-state uncharged solute transport.",
+    "The van 't Hoff osmotic pressure equation assumes an ideal, dilute aqueous solution across an ideally semipermeable membrane (reflection coefficient sigma = 1).",
+    "Electrochemical free-energy transport equations assume constant temperature T, constant membrane potential Delta_psi, and activity coefficients approximated by molar concentrations."
+  ],
+  "equations": [
+    {
+      "latex": "J = P (C_{\\text{out}} - C_{\\text{in}})",
+      "symbols": [
+        {
+          "symbol": "J",
+          "meaning": "Net inward solute flux (mol/(m^2*s))",
+          "unit": "mol/(m^2*s)"
+        },
+        {
+          "symbol": "P",
+          "meaning": "Membrane permeability coefficient (m/s)",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "C_out",
+          "meaning": "Extracellular concentration (mol/m^3)",
+          "unit": "mol/m^3"
+        },
+        {
+          "symbol": "C_in",
+          "meaning": "Intracellular concentration (mol/m^3)",
+          "unit": "mol/m^3"
+        }
+      ]
+    },
+    {
+      "latex": "\\Pi = i M R T",
+      "symbols": [
+        {
+          "symbol": "Pi",
+          "meaning": "Osmotic pressure (Pa)",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "i",
+          "meaning": "van 't Hoff dissociation factor",
+          "unit": "dimensionless (count or ratio)"
+        },
+        {
+          "symbol": "M",
+          "meaning": "Solute concentration (mol/m^3)",
+          "unit": "mol/m^3"
+        },
+        {
+          "symbol": "R",
+          "meaning": "Molar gas constant (8.314462618 J/(mol*K))",
+          "unit": "J/(mol*K)"
+        },
+        {
+          "symbol": "T",
+          "meaning": "Absolute temperature (K)",
+          "unit": "K"
+        }
+      ]
+    },
+    {
+      "latex": "\\Delta G_{\\text{transport}} = R T \\ln\\left(\\frac{C_{\\text{in}}}{C_{\\text{out}}}\\right) + z F \\Delta\\psi",
+      "symbols": [
+        {
+          "symbol": "Delta_G_transport",
+          "meaning": "Molar free energy for inward transfer (J/mol)",
+          "unit": "J/mol"
+        },
+        {
+          "symbol": "z",
+          "meaning": "Ionic charge number",
+          "unit": "dimensionless (count or ratio)"
+        },
+        {
+          "symbol": "F",
+          "meaning": "Faraday constant (96485.33212 C/mol)",
+          "unit": "C/mol"
+        },
+        {
+          "symbol": "Delta_psi",
+          "meaning": "Transmembrane potential inside minus outside (V)",
+          "unit": "V"
+        }
+      ]
+    }
+  ],
+  "references": [
+    "openstax2018bio2e_ch5",
+    "singer1972fluidmosaic",
+    "nicolson2013fluidmosaic",
+    "bipm2019si",
+    "cooper2000cell"
+  ],
+  "validation": {
+    "level": "L0",
+    "limitations": [
+      "Preliminary research draft; independent human scientific review and rights verification deferred. Engineering tests do not certify scientific correctness. Original metadata, including equation labels, is preserved in evidence/mission-07-original/."
+    ]
+  },
+  "evidence": [
+    "evidence.md",
+    "examples.py",
+    "test_cases.json"
+  ]
+}

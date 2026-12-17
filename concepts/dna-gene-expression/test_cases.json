@@ -1,0 +1,123 @@
+{
+  "concept_id": "biology.genetics.dna-gene-expression",
+  "version": "0.1.0",
+  "module": "examples.py",
+  "tolerance_policy": {
+    "rtol": 1e-09,
+    "atol": 1e-12,
+    "justification": "Exact integer and discrete-symbol operations; 1e-9 tolerance applies to redundancy_ratio."
+  },
+  "cases": [
+    {
+      "id": "dg_normal_triplet_code",
+      "category": "normal",
+      "function": "minimum_codon_length",
+      "inputs": {
+        "alphabet_size": 4,
+        "required_signals": 21
+      },
+      "expected": {
+        "k_min": 3,
+        "total_codons": 64,
+        "redundancy_ratio": 3.0476190476190474
+      },
+      "independent_calculation": "4^2=16 < 21 <= 64=4^3; 64/21=3.047619."
+    },
+    {
+      "id": "dg_boundary_exact_power",
+      "category": "boundary",
+      "function": "minimum_codon_length",
+      "inputs": {
+        "alphabet_size": 4,
+        "required_signals": 16
+      },
+      "expected": {
+        "k_min": 2,
+        "total_codons": 16,
+        "redundancy_ratio": 1.0
+      },
+      "independent_calculation": "4^2=16 exactly."
+    },
+    {
+      "id": "dg_normal_transcribe_toy",
+      "category": "normal",
+      "function": "transcribe_toy_template",
+      "inputs": {
+        "dna_3_to_5": "TACCGAACTTTTATT"
+      },
+      "expected": "AUGGCUUGAAAAUAA",
+      "independent_calculation": "Template complement T->A, A->U, C->G, G->C."
+    },
+    {
+      "id": "dg_normal_translate_toy",
+      "category": "normal",
+      "function": "translate_toy_mrna",
+      "inputs": {
+        "mrna_5_to_3": "AUGGCUUGAAAAUAA"
+      },
+      "expected": [
+        "Met",
+        "Ala",
+        "STOP"
+      ],
+      "independent_calculation": "AUG=Met, GCU=Ala, UGA=STOP."
+    },
+    {
+      "id": "dg_normal_frameshift_toy",
+      "category": "normal",
+      "function": "translate_toy_mrna",
+      "inputs": {
+        "mrna_5_to_3": "AUGAGCUUGAAAAUAA"
+      },
+      "expected": [
+        "Met",
+        "Ser",
+        "Leu",
+        "Lys",
+        "Ile"
+      ],
+      "independent_calculation": "AUG-AGC-UUG-AAA-AUA -> Met-Ser-Leu-Lys-Ile."
+    },
+    {
+      "id": "dg_normal_reg_states_10",
+      "category": "normal",
+      "function": "binary_regulatory_states",
+      "inputs": {
+        "n_genes": 10
+      },
+      "expected": 1024,
+      "independent_calculation": "2^10 = 1024."
+    },
+    {
+      "id": "dg_boundary_reg_states_1",
+      "category": "boundary",
+      "function": "binary_regulatory_states",
+      "inputs": {
+        "n_genes": 1
+      },
+      "expected": 2,
+      "independent_calculation": "2^1 = 2."
+    },
+    {
+      "id": "dg_invalid_rna_in_dna",
+      "category": "invalid",
+      "function": "transcribe_toy_template",
+      "inputs": {
+        "dna_3_to_5": "AUGC"
+      },
+      "expected_exception": "ValueError",
+      "independent_calculation": "Uracil U is invalid in DNA."
+    },
+    {
+      "id": "dg_invalid_alphabet_1",
+      "category": "invalid",
+      "function": "minimum_codon_length",
+      "inputs": {
+        "alphabet_size": 1,
+        "required_signals": 21
+      },
+      "expected_exception": "ValueError",
+      "independent_calculation": "Alphabet size < 2 cannot encode multiple signals."
+    }
+  ]
+}

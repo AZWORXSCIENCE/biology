@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.1.0",
+  "id": "biology.evolution.natural-selection",
+  "title": "Evolution and Natural Selection",
+  "domain": "biology",
+  "level": "beginner",
+  "version": "0.1.0",
+  "language": "en",
+  "license": "NOASSERTION",
+  "prerequisites": [
+    "biology.genetics.inheritance"
+  ],
+  "learning_objectives": [
+    "Explain universal common ancestry, heritable variation, natural selection, Darwinian fitness, and adaptation.",
+    "Distinguish five population-level evolutionary forces: natural selection, genetic drift, gene flow, mutation, and non-random mating.",
+    "Apply the Hardy-Weinberg equilibrium null model alongside idealized selection, migration, and Wright-Fisher drift equations.",
+    "Explain mechanisms of speciation, reproductive isolation, and converging lines of empirical evidence for evolution.",
+    "Refute documented misconceptions about evolution and evaluate simplifying assumptions of population-genetics models."
+  ],
+  "assumptions": [
+    "Hardy-Weinberg equilibrium assumes an infinite, randomly mating diploid population with discrete non-overlapping generations and zero selection, mutation, or migration.",
+    "Single-locus deterministic viability selection assumes constant genotype fitnesses (w_AA, w_Aa, w_aa), random mating prior to selection, and infinite population size.",
+    "Idealized Wright-Fisher genetic drift models a constant finite diploid population of size N with neutral alleles, binomial gamete sampling, and no overlapping generations."
+  ],
+  "equations": [
+    {
+      "name": "Hardy-Weinberg equilibrium genotype proportions",
+      "latex": "p + q = 1, \\quad p^2 + 2pq + q^2 = 1",
+      "variables": {
+        "p": "Allele A frequency (0 <= p <= 1)",
+        "q": "Allele a frequency (1 - p)"
+      }
+    },
+    {
+      "name": "Deterministic single-locus viability selection recursion",
+      "latex": "p_{t+1} = \\frac{p_t^2 w_{AA} + p_t q_t w_{Aa}}{\\bar{w}}, \\quad \\bar{w} = p_t^2 w_{AA} + 2 p_t q_t w_{Aa} + q_t^2 w_{aa}",
+      "variables": {
+        "p_t": "Allele A frequency at generation t",
+        "w_bar": "Mean population fitness (> 0)"
+      }
+    },
+    {
+      "name": "One-way continent-island gene flow",
+      "latex": "p' = (1 - m) p_{\\text{res}} + m p_{\\text{mig}}",
+      "variables": {
+        "m": "Migration fraction (0 <= m <= 1)",
+        "p_res": "Resident frequency",
+        "p_mig": "Migrant frequency"
+      }
+    },
+    {
+      "name": "Single-generation neutral Wright-Fisher drift variance",
+      "latex": "\\operatorname{Var}(p_{t+1} \\mid p_t) = \\frac{p_t(1 - p_t)}{2N}",
+      "variables": {
+        "N": "Constant diploid population size (>= 1)",
+        "p_t": "Allele frequency at generation t"
+      }
+    }
+  ],
+  "references": [
+    "openstax2018bio2e_ch18",
+    "openstax2018bio2e_ch19",
+    "theobald2010commonancestry",
+    "hardy1908mendelian",
+    "edwards2008hardyweinberg",
+    "dequeiroz2007species",
+    "grant2002finches",
+    "gregory2009naturalselection",
+    "ucmp2026evolution"
+  ],
+  "validation": {
+    "level": "L0",
+    "status": "preliminary_research_draft",
+    "independent_human_review": "deferred",
+    "schema_ci_validated": false
+  },
+  "evidence": {
+    "summary_file": "evidence.md",
+    "sources_count": 9,
+    "computational_examples_file": "examples.py",
+    "test_cases_file": "test_cases.json"
+  }
+}

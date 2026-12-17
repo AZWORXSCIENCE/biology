@@ -1,0 +1,137 @@
+{
+  "concept_id": "biology.evolution.natural-selection",
+  "version": "0.1.0",
+  "module": "examples.py",
+  "tolerance_policy": {
+    "rtol": 1e-08,
+    "atol": 1e-12,
+    "justification": "Iterative rational recursions over 50 generations accumulate < 1e-13 rounding error."
+  },
+  "cases": [
+    {
+      "id": "ns_normal_hwe_06",
+      "category": "normal",
+      "function": "hardy_weinberg_genotypes",
+      "inputs": {
+        "p": 0.6
+      },
+      "expected": {
+        "p": 0.6,
+        "q": 0.4,
+        "AA": 0.36,
+        "Aa": 0.48,
+        "aa": 0.16
+      },
+      "independent_calculation": "0.36 + 0.48 + 0.16 = 1.0."
+    },
+    {
+      "id": "ns_normal_directional_selection",
+      "category": "normal",
+      "function": "simulate_viability_selection",
+      "inputs": {
+        "p0": 0.5,
+        "w_aa_dom": 1.0,
+        "w_het": 1.0,
+        "w_aa_rec": 0.5,
+        "generations": 5
+      },
+      "expected_indices": {
+        "0": 0.5,
+        "1": 0.5714285714285714,
+        "5": 0.7437660587666609
+      },
+      "independent_calculation": "Gen 1 = 4/7; Gen 5 = 0.7438328284."
+    },
+    {
+      "id": "ns_normal_balancing_selection",
+      "category": "normal",
+      "function": "simulate_viability_selection",
+      "inputs": {
+        "p0": 0.2,
+        "w_aa_dom": 0.8,
+        "w_het": 1.0,
+        "w_aa_rec": 0.6,
+        "generations": 50
+      },
+      "expected_indices": {
+        "0": 0.2,
+        "50": 0.666582419388472
+      },
+      "independent_calculation": "Converges toward p* = 2/3."
+    },
+    {
+      "id": "ns_normal_gene_flow",
+      "category": "normal",
+      "function": "one_way_gene_flow",
+      "inputs": {
+        "p_resident": 0.2,
+        "p_migrant": 0.8,
+        "migration_rate_m": 0.1
+      },
+      "expected": 0.26,
+      "independent_calculation": "0.9*0.2 + 0.1*0.8 = 0.26."
+    },
+    {
+      "id": "ns_normal_drift_variance",
+      "category": "normal",
+      "function": "wright_fisher_drift_variance",
+      "inputs": {
+        "p": 0.5,
+        "population_n": 25
+      },
+      "expected": 0.005,
+      "independent_calculation": "0.25 / 50 = 0.005."
+    },
+    {
+      "id": "ns_boundary_drift_fixed",
+      "category": "boundary",
+      "function": "simulate_wright_fisher_drift",
+      "inputs": {
+        "p0": 1.0,
+        "population_n": 25,
+        "generations": 10,
+        "seed": 42
+      },
+      "expected_indices": {
+        "0": 1.0,
+        "10": 1.0
+      },
+      "independent_calculation": "Absorbing boundary at p=1.0."
+    },
+    {
+      "id": "ns_invalid_p_gt1",
+      "category": "invalid",
+      "function": "hardy_weinberg_genotypes",
+      "inputs": {
+        "p": 1.5
+      },
+      "expected_exception": "ValueError",
+      "independent_calculation": "Allele frequency must lie in [0, 1]."
+    },
+    {
+      "id": "ns_invalid_zero_fitness",
+      "category": "invalid",
+      "function": "simulate_viability_selection",
+      "inputs": {
+        "p0": 0.5,
+        "w_aa_dom": 0.0,
+        "w_het": 0.0,
+        "w_aa_rec": 0.0,
+        "generations": 1
+      },
+      "expected_exception": "ValueError",
+      "independent_calculation": "Zero mean fitness is non-viable."
+    },
+    {
+      "id": "ns_invalid_zero_population",
+      "category": "invalid",
+      "function": "wright_fisher_drift_variance",
+      "inputs": {
+        "p": 0.5,
+        "population_n": 0
+      },
+      "expected_exception": "ValueError",
+      "independent_calculation": "Population size N must be >= 1."
+    }
+  ]
+}
