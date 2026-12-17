@@ -1,0 +1,156 @@
+{
+  "concept_id": "biology.genetics.inheritance",
+  "version": "0.1.0",
+  "module": "examples.py",
+  "tolerance_policy": {
+    "rtol": 1e-09,
+    "atol": 1e-12,
+    "justification": "Dyadic Mendelian fractions are exact in binary64; 1e-9 handles general p_plus values."
+  },
+  "cases": [
+    {
+      "id": "inh_normal_monohybrid_complete",
+      "category": "normal",
+      "function": "monohybrid_cross_lumiflora",
+      "inputs": {
+        "parent1": "Gg",
+        "parent2": "Gg",
+        "dominance_mode": "complete"
+      },
+      "expected": {
+        "genotypes": {
+          "GG": 0.25,
+          "Gg": 0.5,
+          "gg": 0.25
+        },
+        "phenotypes": {
+          "bright_glow": 0.75,
+          "no_glow": 0.25
+        }
+      },
+      "independent_calculation": "3/4 bright_glow : 1/4 no_glow."
+    },
+    {
+      "id": "inh_normal_monohybrid_incomplete",
+      "category": "normal",
+      "function": "monohybrid_cross_lumiflora",
+      "inputs": {
+        "parent1": "Gg",
+        "parent2": "Gg",
+        "dominance_mode": "incomplete"
+      },
+      "expected": {
+        "genotypes": {
+          "GG": 0.25,
+          "Gg": 0.5,
+          "gg": 0.25
+        },
+        "phenotypes": {
+          "bright_glow": 0.25,
+          "dim_intermediate_glow": 0.5,
+          "no_glow": 0.25
+        }
+      },
+      "independent_calculation": "1:2:1 incomplete dominance."
+    },
+    {
+      "id": "inh_normal_dihybrid_9331",
+      "category": "normal",
+      "function": "dihybrid_cross_lumiflora",
+      "inputs": {
+        "parent1": "GgRr",
+        "parent2": "GgRr"
+      },
+      "expected": {
+        "bright_glow+round_leaf": 0.5625,
+        "bright_glow+notched_leaf": 0.1875,
+        "no_glow+round_leaf": 0.1875,
+        "no_glow+notched_leaf": 0.0625
+      },
+      "independent_calculation": "9/16, 3/16, 3/16, 1/16."
+    },
+    {
+      "id": "inh_normal_dihybrid_testcross",
+      "category": "normal",
+      "function": "dihybrid_cross_lumiflora",
+      "inputs": {
+        "parent1": "GgRr",
+        "parent2": "ggrr"
+      },
+      "expected": {
+        "bright_glow+round_leaf": 0.25,
+        "bright_glow+notched_leaf": 0.25,
+        "no_glow+round_leaf": 0.25,
+        "no_glow+notched_leaf": 0.25
+      },
+      "independent_calculation": "1:1:1:1 testcross."
+    },
+    {
+      "id": "inh_normal_polygenic_3loci",
+      "category": "normal",
+      "function": "polygenic_additive_distribution",
+      "inputs": {
+        "n_loci": 3,
+        "p_plus": 0.5
+      },
+      "expected": {
+        "mean": 3.0,
+        "variance": 1.5,
+        "pmf": {
+          "0": 0.015625,
+          "1": 0.09375,
+          "2": 0.234375,
+          "3": 0.3125,
+          "4": 0.234375,
+          "5": 0.09375,
+          "6": 0.015625
+        }
+      },
+      "independent_calculation": "Binomial(6, 0.5)."
+    },
+    {
+      "id": "inh_boundary_polygenic_p0",
+      "category": "boundary",
+      "function": "polygenic_additive_distribution",
+      "inputs": {
+        "n_loci": 2,
+        "p_plus": 0.0
+      },
+      "expected": {
+        "mean": 0.0,
+        "variance": 0.0,
+        "pmf": {
+          "0": 1.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0
+        }
+      },
+      "independent_calculation": "All mass at K=0 when p=0."
+    },
+    {
+      "id": "inh_invalid_allele",
+      "category": "invalid",
+      "function": "monohybrid_cross_lumiflora",
+      "inputs": {
+        "parent1": "XX",
+        "parent2": "Gg",
+        "dominance_mode": "complete"
+      },
+      "expected_exception": "ValueError",
+      "independent_calculation": "Only G/g alleles permitted."
+    },
+    {
+      "id": "inh_invalid_prob_gt1",
+      "category": "invalid",
+      "function": "polygenic_additive_distribution",
+      "inputs": {
+        "n_loci": 3,
+        "p_plus": 1.2
+      },
+      "expected_exception": "ValueError",
+      "independent_calculation": "Probability cannot exceed 1.0."
+    }
+  ]
+}

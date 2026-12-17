@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.1.0",
+  "id": "biology.cell.membrane-transport",
+  "title": "Cell Membranes and Transport",
+  "domain": "biology",
+  "level": "beginner",
+  "version": "0.1.0",
+  "language": "en",
+  "license": "NOASSERTION",
+  "prerequisites": [
+    "biology.cell.cell-structure",
+    "chemistry.quantitative.solution-concentration"
+  ],
+  "learning_objectives": [
+    "Describe the amphipathic phospholipid bilayer and the updated fluid mosaic model of membrane organization.",
+    "Distinguish integral, peripheral, channel, carrier, and pump membrane proteins and explain selective permeability.",
+    "Contrast simple diffusion, facilitated diffusion, osmosis, primary active transport, secondary active transport, endocytosis, and exocytosis.",
+    "Explain concentration and electrochemical gradients and quantify idealized transmembrane flux, osmotic pressure, and transport free energy.",
+    "Evaluate the simplifying assumptions and biophysical limitations of idealized linear diffusion and dilute-solution osmotic equations."
+  ],
+  "assumptions": [
+    "Fick's first law across a membrane assumes a homogeneous, planar lipid barrier of constant permeability coefficient P and steady-state uncharged solute transport.",
+    "The van 't Hoff osmotic pressure equation assumes an ideal, dilute aqueous solution across an ideally semipermeable membrane (reflection coefficient sigma = 1).",
+    "Electrochemical free-energy transport equations assume constant temperature T, constant membrane potential Delta_psi, and activity coefficients approximated by molar concentrations."
+  ],
+  "equations": [
+    {
+      "name": "Membrane form of Fick's first law",
+      "latex": "J = P (C_{\\text{out}} - C_{\\text{in}})",
+      "variables": {
+        "J": "Net inward solute flux (mol/(m^2*s))",
+        "P": "Membrane permeability coefficient (m/s)",
+        "C_out": "Extracellular concentration (mol/m^3)",
+        "C_in": "Intracellular concentration (mol/m^3)"
+      }
+    },
+    {
+      "name": "van 't Hoff ideal osmotic pressure",
+      "latex": "\\Pi = i M R T",
+      "variables": {
+        "Pi": "Osmotic pressure (Pa)",
+        "i": "van 't Hoff dissociation factor",
+        "M": "Solute concentration (mol/m^3)",
+        "R": "Molar gas constant (8.314462618 J/(mol*K))",
+        "T": "Absolute temperature (K)"
+      }
+    },
+    {
+      "name": "Electrochemical transport Gibbs free-energy change",
+      "latex": "\\Delta G_{\\text{transport}} = R T \\ln\\left(\\frac{C_{\\text{in}}}{C_{\\text{out}}}\\right) + z F \\Delta\\psi",
+      "variables": {
+        "Delta_G_transport": "Molar free energy for inward transfer (J/mol)",
+        "z": "Ionic charge number",
+        "F": "Faraday constant (96485.33212 C/mol)",
+        "Delta_psi": "Transmembrane potential inside minus outside (V)"
+      }
+    }
+  ],
+  "references": [
+    "openstax2018bio2e_ch5",
+    "singer1972fluidmosaic",
+    "nicolson2013fluidmosaic",
+    "bipm2019si",
+    "cooper2000cell"
+  ],
+  "validation": {
+    "level": "L0",
+    "status": "preliminary_research_draft",
+    "independent_human_review": "deferred",
+    "schema_ci_validated": false
+  },
+  "evidence": {
+    "summary_file": "evidence.md",
+    "sources_count": 5,
+    "computational_examples_file": "examples.py",
+    "test_cases_file": "test_cases.json"
+  }
+}

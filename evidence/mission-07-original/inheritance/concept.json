@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.1.0",
+  "id": "biology.genetics.inheritance",
+  "title": "Inheritance and Genetic Variation",
+  "domain": "biology",
+  "level": "beginner",
+  "version": "0.1.0",
+  "language": "en",
+  "license": "NOASSERTION",
+  "prerequisites": [
+    "biology.genetics.dna-gene-expression",
+    "math.probability.discrete-intro"
+  ],
+  "learning_objectives": [
+    "Define alleles, loci, homozygosity, heterozygosity, genotype, and phenotype, and link Mendelian ratios to meiotic chromosome behavior.",
+    "Apply Mendel's laws of segregation and independent assortment using Punnett squares and discrete probability product and sum rules.",
+    "Contrast complete dominance, incomplete dominance, codominance, and polygenic inheritance.",
+    "Explain conceptually how mutations generate allelic variation and how environmental conditions modulate phenotypic expression.",
+    "Evaluate the empirical limitations of classical Mendelian models, including linkage, epistasis, reduced penetrance, and multifactorial traits."
+  ],
+  "assumptions": [
+    "Mendelian cross probability models assume diploid autosomal inheritance, equal gamete segregation (1/2 per allele), random fertilization, unlinked loci, complete viability, and complete penetrance.",
+    "Additive polygenic binomial models assume n independent unlinked diploid loci with equal additive effect (+1) per plus-allele and zero epistasis or environmental variance.",
+    "All computational examples use the fictional plant Lumiflora ficta and neutral traits, avoiding personalized human genetic prediction."
+  ],
+  "equations": [
+    {
+      "name": "Multihybrid F2 combinatorial cardinalities",
+      "latex": "N_{\\text{gametes}} = 2^n, \\quad N_{\\text{genotypes}} = 3^n, \\quad N_{\\text{phenotypes (complete dom.)}} = 2^n",
+      "variables": {
+        "n": "Number of independently assorting heterozygous loci (integer >= 1)"
+      }
+    },
+    {
+      "name": "Idealized additive polygenic binomial distribution",
+      "latex": "P(K = k) = \\binom{2n}{k} p^k (1 - p)^{2n - k}, \\quad \\mu = 2np, \\quad \\sigma^2 = 2np(1-p)",
+      "variables": {
+        "K": "Total count of additive plus-alleles (0 to 2n)",
+        "n": "Number of unlinked diploid loci",
+        "p": "Probability of inheriting a plus-allele per haploid copy"
+      }
+    }
+  ],
+  "references": [
+    "openstax2018bio2e_ch12",
+    "abbott2016mendel",
+    "visscher2019fisher",
+    "mackay2014epistasis",
+    "cooper2013penetrance",
+    "nhgri2026inheritance"
+  ],
+  "validation": {
+    "level": "L0",
+    "status": "preliminary_research_draft",
+    "independent_human_review": "deferred",
+    "schema_ci_validated": false
+  },
+  "evidence": {
+    "summary_file": "evidence.md",
+    "sources_count": 6,
+    "computational_examples_file": "examples.py",
+    "test_cases_file": "test_cases.json"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.1.0",
+  "id": "biology.genetics.dna-gene-expression",
+  "title": "DNA and Gene Expression",
+  "domain": "biology",
+  "level": "beginner",
+  "version": "0.1.0",
+  "language": "en",
+  "license": "NOASSERTION",
+  "prerequisites": [
+    "biology.cell.cell-structure",
+    "biology.metabolism.biomolecules-energy"
+  ],
+  "learning_objectives": [
+    "Compare the chemical architecture of DNA and RNA, including nucleotides, 5'-to-3' phosphodiester directionality, and complementary base pairing.",
+    "Describe how genetic information is organized into genes, chromosomes, and genomes in prokaryotes and eukaryotes.",
+    "Explain semiconservative DNA replication, transcription, RNA processing, the triplet genetic code, and ribosomal protein synthesis at a conceptual level.",
+    "Explain how multi-level gene regulation produces diverse specialized cell types from an identical genome.",
+    "Identify key empirical exceptions and limitations to overly rigid unidirectional 'DNA to RNA to protein' schematics."
+  ],
+  "assumptions": [
+    "Minimum codon length calculations assume uniform, non-overlapping fixed-length words over an A-letter nucleotide alphabet encoding S_req distinct biochemical signals.",
+    "Toy synthetic transcription and translation examples apply the standard nuclear genetic code to short fictional sequences strictly for educational reading-frame illustration.",
+    "Binary regulatory state counting (Omega_reg = 2^n) abstracts continuous, stochastic, cooperative gene regulation into independent on/off switches."
+  ],
+  "equations": [
+    {
+      "name": "Minimum uniform codon length",
+      "latex": "k_{\\min} = \\left\\lceil \\log_A(S_{\\text{req}}) \\right\\rceil",
+      "variables": {
+        "k_min": "Minimum integer codon length (nucleotides)",
+        "A": "Nucleotide alphabet size (4 for canonical DNA/RNA)",
+        "S_req": "Required distinct signals (21 for 20 amino acids + stop)"
+      }
+    },
+    {
+      "name": "Idealized binary regulatory state space",
+      "latex": "\\Omega_{\\text{reg}} = 2^n",
+      "variables": {
+        "Omega_reg": "Count of distinct binary on/off expression profiles",
+        "n": "Number of independently regulated genes (integer >= 1)"
+      }
+    }
+  ],
+  "references": [
+    "openstax2018bio2e_ch14",
+    "openstax2018bio2e_ch15",
+    "openstax2018bio2e_ch16",
+    "watson1953dna",
+    "meselson1958replication",
+    "crick1961geneticcode",
+    "crick1970centraldogma",
+    "baltimore1970reversetrans",
+    "nhgri2026glossary",
+    "emblebi2026expratlas",
+    "embl2026krebs"
+  ],
+  "validation": {
+    "level": "L0",
+    "status": "preliminary_research_draft",
+    "independent_human_review": "deferred",
+    "schema_ci_validated": false
+  },
+  "evidence": {
+    "summary_file": "evidence.md",
+    "sources_count": 11,
+    "computational_examples_file": "examples.py",
+    "test_cases_file": "test_cases.json"
+  }
+}

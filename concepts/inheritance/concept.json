@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.1.0",
+  "id": "biology.genetics.inheritance",
+  "title": "Inheritance and Genetic Variation",
+  "domain": "biology",
+  "level": "beginner",
+  "version": "0.1.0",
+  "language": "en",
+  "license": "NOASSERTION",
+  "prerequisites": [
+    "biology.genetics.dna-gene-expression",
+    "math.probability.discrete-intro"
+  ],
+  "learning_objectives": [
+    "Define alleles, loci, homozygosity, heterozygosity, genotype, and phenotype, and link Mendelian ratios to meiotic chromosome behavior.",
+    "Apply Mendel's laws of segregation and independent assortment using Punnett squares and discrete probability product and sum rules.",
+    "Contrast complete dominance, incomplete dominance, codominance, and polygenic inheritance.",
+    "Explain conceptually how mutations generate allelic variation and how environmental conditions modulate phenotypic expression.",
+    "Evaluate the empirical limitations of classical Mendelian models, including linkage, epistasis, reduced penetrance, and multifactorial traits."
+  ],
+  "assumptions": [
+    "Mendelian cross probability models assume diploid autosomal inheritance, equal gamete segregation (1/2 per allele), random fertilization, unlinked loci, complete viability, and complete penetrance.",
+    "Additive polygenic binomial models assume n independent unlinked diploid loci with equal additive effect (+1) per plus-allele and zero epistasis or environmental variance.",
+    "All computational examples use the fictional plant Lumiflora ficta and neutral traits, avoiding personalized human genetic prediction."
+  ],
+  "equations": [
+    {
+      "latex": "N_{\\text{gametes}} = 2^n, \\quad N_{\\text{genotypes}} = 3^n, \\quad N_{\\text{phenotypes (complete dom.)}} = 2^n",
+      "symbols": [
+        {
+          "symbol": "n",
+          "meaning": "Number of independently assorting heterozygous loci (integer >= 1)",
+          "unit": "dimensionless (count or ratio)"
+        }
+      ]
+    },
+    {
+      "latex": "P(K = k) = \\binom{2n}{k} p^k (1 - p)^{2n - k}, \\quad \\mu = 2np, \\quad \\sigma^2 = 2np(1-p)",
+      "symbols": [
+        {
+          "symbol": "K",
+          "meaning": "Total count of additive plus-alleles (0 to 2n)",
+          "unit": "dimensionless (count or ratio)"
+        },
+        {
+          "symbol": "n",
+          "meaning": "Number of unlinked diploid loci",
+          "unit": "dimensionless (count or ratio)"
+        },
+        {
+          "symbol": "p",
+          "meaning": "Probability of inheriting a plus-allele per haploid copy",
+          "unit": "dimensionless (count or ratio)"
+        }
+      ]
+    }
+  ],
+  "references": [
+    "openstax2018bio2e_ch12",
+    "abbott2016mendel",
+    "visscher2019fisher",
+    "mackay2014epistasis",
+    "cooper2013penetrance",
+    "nhgri2026inheritance"
+  ],
+  "validation": {
+    "level": "L0",
+    "limitations": [
+      "Preliminary research draft; independent human scientific review and rights verification deferred. Engineering tests do not certify scientific correctness. Original metadata, including equation labels, is preserved in evidence/mission-07-original/."
+    ]
+  },
+  "evidence": [
+    "evidence.md",
+    "examples.py",
+    "test_cases.json"
+  ]
+}

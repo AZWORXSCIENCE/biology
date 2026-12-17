@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.1.0",
+  "id": "biology.cell.cell-structure",
+  "title": "Cell Structure and Organization",
+  "domain": "biology",
+  "level": "beginner",
+  "version": "0.1.0",
+  "language": "en",
+  "license": "NOASSERTION",
+  "prerequisites": [
+    "chemistry.fundamentals.chemical-bonding"
+  ],
+  "learning_objectives": [
+    "State the classical tenets and modern extensions of cell theory alongside biological edge cases.",
+    "Contrast prokaryotic and eukaryotic cell architectures, as well as plant and animal eukaryotic cells.",
+    "Relate the structure of major organelles (nucleus, ribosomes, endomembrane system, mitochondria, chloroplasts) and the cytoskeleton to specialized cellular functions.",
+    "Quantify how surface-area-to-volume (SA:V) geometry and passive diffusion timescales physically constrain cell size and shape.",
+    "Map hierarchical levels of biological organization and identify limitations of simplified static cell models."
+  ],
+  "assumptions": [
+    "Geometric SA:V formulas approximate cells as smooth spheres or right circular cylinders without microvilli or membrane infoldings.",
+    "Three-dimensional passive diffusion timescale tau_diff = r^2 / (6*D) assumes an isotropic, homogeneous cytosol without macromolecular crowding or active motor transport.",
+    "Standard textbook plant and animal cell comparisons describe generalized archetypes rather than specialized exceptions such as anucleate mammalian erythrocytes or multinucleate skeletal muscle fibers."
+  ],
+  "equations": [
+    {
+      "latex": "\\frac{A_{\\text{sphere}}}{V_{\\text{sphere}}} = \\frac{3}{r}",
+      "symbols": [
+        {
+          "symbol": "A_sphere",
+          "meaning": "Surface area of spherical cell (um^2)",
+          "unit": "um^2"
+        },
+        {
+          "symbol": "V_sphere",
+          "meaning": "Volume of spherical cell (um^3)",
+          "unit": "um^3"
+        },
+        {
+          "symbol": "r",
+          "meaning": "Radius of spherical cell (um)",
+          "unit": "um"
+        }
+      ]
+    },
+    {
+      "latex": "\\frac{A_{\\text{cyl}}}{V_{\\text{cyl}}} = \\frac{2}{r} + \\frac{2}{L}",
+      "symbols": [
+        {
+          "symbol": "A_cyl",
+          "meaning": "Total surface area including end caps (um^2)",
+          "unit": "um^2"
+        },
+        {
+          "symbol": "V_cyl",
+          "meaning": "Volume of cylindrical cell (um^3)",
+          "unit": "um^3"
+        },
+        {
+          "symbol": "r",
+          "meaning": "Cross-sectional radius (um)",
+          "unit": "um"
+        },
+        {
+          "symbol": "L",
+          "meaning": "Cylinder length (um)",
+          "unit": "um"
+        }
+      ]
+    },
+    {
+      "latex": "\\tau_{\\text{diff}} = \\frac{r^2}{6 D}",
+      "symbols": [
+        {
+          "symbol": "tau_diff",
+          "meaning": "Characteristic 3D passive diffusion time (s)",
+          "unit": "s"
+        },
+        {
+          "symbol": "r",
+          "meaning": "Characteristic travel radius (um)",
+          "unit": "um"
+        },
+        {
+          "symbol": "D",
+          "meaning": "Cytosolic diffusion coefficient (um^2/s)",
+          "unit": "um^2/s"
+        }
+      ]
+    }
+  ],
+  "references": [
+    "openstax2018bio2e_ch4",
+    "mazzarello1999celltheory",
+    "cooper2000cell",
+    "martin2015endosymbiosis",
+    "marshall2012cellsize",
+    "embl2026cbb"
+  ],
+  "validation": {
+    "level": "L0",
+    "limitations": [
+      "Preliminary research draft; independent human scientific review and rights verification deferred. Engineering tests do not certify scientific correctness. Original metadata, including equation labels, is preserved in evidence/mission-07-original/."
+    ]
+  },
+  "evidence": [
+    "evidence.md",
+    "examples.py",
+    "test_cases.json"
+  ]
+}
